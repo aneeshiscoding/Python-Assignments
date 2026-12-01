@@ -1,0 +1,11 @@
+import sqlite3
+conn = sqlite3.connect("Database_Practice.db")
+cur = conn.cursor()
+student = """CREATE TABLE STUDENTS
+(STUDENT_ROLL_NO INTEGER PRIMARY KEY AUTOINCREMENT, 
+STUDENT_NAME VARCHAR(255) NOT NULL,
+STUDENT_CLASS VARCHAR(255) NOT NULL, 
+STUDENT_EMAIL VARCHAR(255) NOT NULL,
+STUDENT_PHONE_NUM INTEGER NOT NULL)"""
+cur.execute(student)
+conn.close()

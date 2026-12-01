@@ -1,8 +1,11 @@
 class Student():
-    def s_details(self):
-        print("name = arun")
-        print("age = 25")
-        print("department = CSE")
+    def s_details(self,n,a,d):
+        self.name=n
+        self.age=a
+        self.department=d
+        print("name = " ,self.name)
+        print("age = " ,a)
+        print("department = " ,d)
 
 #in order to print a data from a function, you must call the function. 
 s1 = Student()

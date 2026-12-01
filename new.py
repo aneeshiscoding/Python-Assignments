@@ -222,4 +222,58 @@
 # print(has_unique_chars("1234566"))
 
 
+# def abc(a,b):
+#         return a+b
 
+# def xyz(x): #x=abc(3,4)
+#         return x+10   #return abc(3,4) + 10 #return 7+10
+
+# print(abc(5,4))
+# print(xyz(10))
+# print(xyz(abc(3,4)))
+
+# def main(x):
+#     def sub():
+#         print("hello")
+#         x()
+#         print("hi")
+#     return sub
+# @main #main(xyz)
+# def xyz():
+#     print("akhil")
+
+# xyz()
+
+
+
+import sqlite3
+con=sqlite3.connect("newdb.db")
+c=con.cursor()
+# c.execute("""
+#           CREATE TABLE teacher(
+#               name TEXT,
+#               age INTEGER,
+#               dep TEXT,
+#               salary INTEGER
+#           );
+# """)
+
+# c.execute("""
+#     INSERT INTO Student(name, age, dep)
+#     VALUES ('akhil', 24, 'EEE')
+#     """)
+# con.commit()
+
+# n=input("Enter your name")
+# a=int(input("Enter your age"))
+# d=input("Enter your Dept")
+
+# c.execute("""
+#     INSERT INTO Student(name, age, dep)
+#     VALUES(?,?,?);
+#     """,(n,a,d))
+# con.commit()
+
+c.execute(" SELECT * FROM student")
+for i in c.fetchall():
+    print(i)
